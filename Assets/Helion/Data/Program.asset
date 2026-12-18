@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f44d3d5c26ea67444ab5c43ad0a82bc2, type: 3}
+  m_Name: Program
+  m_EditorClassIdentifier: Assembly-CSharp::Helion.ProgramData
+  missions:
+  - title: Os mundos rochosos
+    goal: "Visite Mercúrio, Vênus, Terra e Marte."
+    visits: 01000000020000000300000004000000i
+  - title: Gigantes do Sistema Solar
+    goal: "Veja Júpiter, Saturno, Urano e Netuno."
+    visits: 05000000060000000700000008000000i
+  - title: "A dan\xE7a da Terra"
+    goal: "Avance pelas estações no laboratório."
+    visits: 0a000000i
+  - title: "Al\xE9m dos an\xE9is"
+    goal: "Compare o gelo de Saturno com as rochas da Lua."
+    visits: 0600000009000000i
+  - title: "Sombras no espa\xE7o"
+    goal: "Alinhe o Sol, a Terra e a Lua nos dois eclipses."
+    visits: 0c0000000d000000i
+  topics:
+  - "Esta\xE7\xF5es do ano"
+  - Fases da Lua
+  - Eclipse solar
+  - Eclipse lunar
+  - "Rota\xE7\xE3o e transla\xE7\xE3o"
+  - Gravidade
+  - "Di\xE2metros"
+  - "Inclina\xE7\xE3o axial"
+  notes:
+  - "A inclinação da Terra muda a luz que chega a cada hemisfério ao longo do ano."
+  - "Da Terra, vemos uma parte diferente da face iluminada da Lua a cada fase."
+  - "A Lua passa entre o Sol e a Terra. Sua sombra cobre parte da superfície terrestre."
+  - "A Terra passa entre o Sol e a Lua, projetando sua sombra sobre a Lua."
+  - "A Terra gira sobre seu eixo enquanto completa uma volta ao redor do Sol em cerca de um ano."
+  - "A massa é a mesma. O peso varia com a gravidade."
+  - "Os diâmetros estão na mesma escala."
+  - "O traço atravessa os dois polos e mostra o eixo de rotação. O da Terra se inclina cerca de 23,4°."
+  speeds:
+  - 0.25
+  - 0.5
+  - 1
+  - 2
+  - 5
+  - 10
+  - 25
+  - 50
+  - 100
+  walkSpacing: 0.36
+  autoTurn: 7

@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efb2a184e5950b54c81a51d59467ec36, type: 3}
+  m_Name: Almanaque
+  m_EditorClassIdentifier: Assembly-CSharp::Helion.Ephemeris
+  names:
+  - Sol
+  - "Merc\xFArio"
+  - "V\xEAnus"
+  - Terra
+  - Marte
+  - "J\xFApiter"
+  - Saturno
+  - Urano
+  - Netuno
+  - Lua
+  maps:
+  - sun
+  - mercury
+  - venus_atmosphere
+  - earth_daymap
+  - mars
+  - jupiter
+  - saturn
+  - uranus
+  - neptune
+  - moon
+  period:
+  - 1
+  - 88
+  - 224.7
+  - 365.26
+  - 687
+  - 4333
+  - 10759
+  - 30687
+  - 60190
+  - 27.32
+  axis:
+  - 7
+  - 0.03
+  - 177.4
+  - 23.44
+  - 25.2
+  - 3.1
+  - 26.7
+  - 97.8
+  - 28.3
+  - 6.7
+  ecc:
+  - 0
+  - 0.206
+  - 0.007
+  - 0.017
+  - 0.093
+  - 0.049
+  - 0.057
+  - 0.046
+  - 0.011
+  - 0.055
+  hours:
+  - 609
+  - 1407.6
+  - 5832
+  - 23.93
+  - 24.62
+  - 9.93
+  - 10.7
+  - 17.24
+  - 16.11
+  - 655.7
+  diameter:
+  - 1392700
+  - 4879
+  - 12104
+  - 12756
+  - 6792
+  - 142984
+  - 120536
+  - 51118
+  - 49528
+  - 3475
+  gravity:
+  - 274
+  - 3.7
+  - 8.87
+  - 9.81
+  - 3.71
+  - 24.79
+  - 10.44
+  - 8.69
+  - 11.15
+  - 1.62
+  mass:
+  - 1,99E30
+  - 3,30E23
+  - 4,87E24
+  - 5,97E24
+  - 6,42E23
+  - 1,90E27
+  - 5,68E26
+  - 8,68E25
+  - 1,02E26
+  - 7,35E22
+  temp: 7c150000a7000000d00100000f000000bfffffff92ffffff74ffffff3dffffff38ffffffecffffffi
+  distance:
+  - 0
+  - 57.9
+  - 108.2
+  - 149.6
+  - 227.9
+  - 778.6
+  - 1433
+  - 2872
+  - 4495
+  - 149.6
+  detail:
+  - "Estrela   /   Hidrog\xEAnio e h\xE9lio\nA granula\xE7\xE3o revela o movimento do plasma."
+  - "Rochoso   /   Exosfera t\xEAnue\nCrateras registram impactos antigos."
+  - "Rochoso   /   Atmosfera rica em CO\u2082\nAs nuvens escondem uma superf\xEDcie muito quente."
+  - "Rochoso   /   Nitrog\xEAnio e oxig\xEAnio\nO gelo polar reflete parte da luz solar."
+  - "Rochoso   /   Atmosfera fina de CO\u2082\nO Olympus Mons \xE9 um vulc\xE3o de escudo."
+  - "Gigante gasoso   /   Hidrog\xEAnio e h\xE9lio\nA Grande Mancha Vermelha \xE9 uma tempestade."
+  - "Gigante gasoso   /   Hidrog\xEAnio e h\xE9lio\nOs an\xE9is cont\xEAm in\xFAmeros fragmentos de gelo."
+  - "Gigante de gelo   /   Hidrog\xEAnio, h\xE9lio e metano\nSeu eixo quase se deita no plano orbital."
+  - "Gigante de gelo   /   Hidrog\xEAnio, h\xE9lio e metano\nVentos intensos cruzam a atmosfera."
+  - "Sat\xE9lite rochoso   /   Exosfera t\xEAnue\nA rota\xE7\xE3o sincronizada mant\xE9m a mesma face voltada para a Terra."
+  missions:
+  - Os mundos rochosos
+  - Gigantes do Sistema Solar
+  - "A dan\xE7a da Terra"
+  - "Al\xE9m dos an\xE9is"
+  - "Sombras no espa\xE7o"
+  labs:
+  - "Esta\xE7\xF5es do ano"
+  - Fases da Lua
+  - Eclipse solar
+  - Eclipse lunar
+  - "Rota\xE7\xE3o e transla\xE7\xE3o"
+  - Gravidade
+  - "Di\xE2metros"
+  - "Inclina\xE7\xE3o axial"
+  notes:
+  - "A inclinação da Terra muda a luz que chega a cada hemisfério ao longo do ano."
+  - "Da Terra, vemos uma parte diferente da face iluminada da Lua a cada fase."
+  - "A Lua passa entre o Sol e a Terra. Sua sombra cobre parte da superfície terrestre."
+  - "A Terra passa entre o Sol e a Lua, projetando sua sombra sobre a Lua."
+  - "A Terra gira sobre seu eixo enquanto completa uma volta ao redor do Sol em cerca de um ano."
+  - "A massa é a mesma. O peso varia com a gravidade."
+  - "Os diâmetros estão na mesma escala."
+  - "O traço atravessa os dois polos e mostra o eixo de rotação. O da Terra se inclina cerca de 23,4°."
